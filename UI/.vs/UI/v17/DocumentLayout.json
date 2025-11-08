@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\dev\\source\\repos\\APIERP\\FrontEnd\\UI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5FA117D4-973F-4EAE-94F8-F852BCB4ED2B}|UI\\UI.csproj|c:\\users\\dev\\source\\repos\\apierp\\frontend\\ui\\ui\\pages\\gestion_estudiante\\estudiantes.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5FA117D4-973F-4EAE-94F8-F852BCB4ED2B}|UI\\UI.csproj|solutionrelative:ui\\pages\\gestion_estudiante\\estudiantes.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FA117D4-973F-4EAE-94F8-F852BCB4ED2B}|UI\\UI.csproj|c:\\users\\dev\\source\\repos\\apierp\\frontend\\ui\\ui\\data\\estudiante\\estudiante.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FA117D4-973F-4EAE-94F8-F852BCB4ED2B}|UI\\UI.csproj|solutionrelative:ui\\data\\estudiante\\estudiante.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 559,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Estudiantes.razor",
+              "DocumentMoniker": "C:\\Users\\dev\\source\\repos\\APIERP\\FrontEnd\\UI\\UI\\Pages\\Gestion_Estudiante\\Estudiantes.razor",
+              "RelativeDocumentMoniker": "UI\\Pages\\Gestion_Estudiante\\Estudiantes.razor",
+              "ToolTip": "C:\\Users\\dev\\source\\repos\\APIERP\\FrontEnd\\UI\\UI\\Pages\\Gestion_Estudiante\\Estudiantes.razor",
+              "RelativeToolTip": "UI\\Pages\\Gestion_Estudiante\\Estudiantes.razor",
+              "ViewState": "AgIAAHUAAAAAAAAAAAAAAJUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-26T20:48:11.569Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Estudiante.cs",
+              "DocumentMoniker": "C:\\Users\\dev\\source\\repos\\APIERP\\FrontEnd\\UI\\UI\\Data\\Estudiante\\Estudiante.cs",
+              "RelativeDocumentMoniker": "UI\\Data\\Estudiante\\Estudiante.cs",
+              "ToolTip": "C:\\Users\\dev\\source\\repos\\APIERP\\FrontEnd\\UI\\UI\\Data\\Estudiante\\Estudiante.cs",
+              "RelativeToolTip": "UI\\Data\\Estudiante\\Estudiante.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T21:50:23.658Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
